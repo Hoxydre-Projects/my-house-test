@@ -11,24 +11,25 @@
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-volet.css">
 <style>
-.compo-803e2793 { background: var(--fond-2); color: var(--texte); padding: clamp(1.5rem,5vw,5rem) 5% clamp(3rem,7vw,7rem); }
-.compo-803e2793 .carnet { display: grid; max-width: 73rem; margin: auto; isolation: isolate; }
-.compo-803e2793 .couverture { background: var(--accent); color: var(--sur-accent); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1.5rem 1.2rem 2rem; border-radius: 10rem 10rem 0 0; }
-.compo-803e2793 .couverture svg { display: block; width: min(62%,15rem); margin: 0 auto -.5rem; }
-.compo-803e2793 .couverture h2 { font: clamp(3rem,8vw,7rem)/1 var(--titre); color: inherit; margin: 0; text-align: center; }
-.compo-803e2793 .page { background: var(--fond); padding: 1.2rem clamp(1.4rem,4vw,4rem); box-shadow: 0 .65rem 0 -.3rem var(--ligne); border-radius: 0 0 .75rem .75rem; }
-.compo-803e2793 .ligne { padding: 1.35rem 0; }
-.compo-803e2793 .ligne+.ligne { border-top: 1px solid var(--ligne); }
-.compo-803e2793 .ligne h3 { font: clamp(1.65rem,3vw,2.5rem)/1.12 var(--titre); margin: 0 0 .6rem; }
-.compo-803e2793 .ligne p { font: 1.05rem/1.55 var(--corps); margin: .2rem 0; max-width: 31ch; }
-.compo-803e2793 .ville { font-weight: 700!important; }
-@media(min-width:52rem) { .compo-803e2793 .carnet { grid-template-columns: 1fr 1.08fr; align-items: stretch; }
-.compo-803e2793 .couverture { border-radius: 50% 50% 0 .8rem / 48% 48% 0 .8rem; padding: 4rem 1.2rem 3rem; transform: rotate(-2deg); transform-origin: right bottom; z-index: -1; }
-.compo-803e2793 .couverture svg { width: min(72%,20rem); }
-.compo-803e2793 .couverture h2 { font-size: clamp(3.5rem,7vw,6.8rem); }
-.compo-803e2793 .page { border-radius: 0 .8rem .8rem 0; padding-block: 2rem; background: linear-gradient(90deg,rgba(32,41,71,.06),transparent 6%),var(--fond); }
-.compo-803e2793 .ligne { padding: 1.8rem 0; } }
-@media (prefers-reduced-motion: reduce) { .compo-803e2793, .compo-803e2793 *, .compo-803e2793 *::before, .compo-803e2793 *::after { animation: none !important; transition: none !important; } }
+.compo-71fbd9d7 { background: #FFF5E2; color: #172859; padding: clamp(1.5rem,5vw,5rem) 5% clamp(3rem,7vw,7rem); }
+.compo-71fbd9d7 .carnet { display: grid; max-width: 73rem; margin: auto; isolation: isolate; }
+.compo-71fbd9d7 .couverture { background: #A81752; color: #FFF5E2; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1.5rem 1.2rem 2rem; border-radius: 10rem 10rem 0 0; }
+.compo-71fbd9d7 .couverture svg { display: block; width: min(55%,14rem); margin: 0 auto -.5rem; }
+.compo-71fbd9d7 .couverture h2 { font: 400 clamp(3rem,8vw,7rem)/1 var(--titre); color: inherit; margin: 0; text-align: center; }
+.compo-71fbd9d7 .page { background: #fff; padding: 1rem clamp(1.25rem,4vw,4rem); box-shadow: 0 .65rem 0 -.3rem #17285924; border-radius: 0 0 .75rem .75rem; display: flex; flex-direction: column; justify-content: center; }
+.compo-71fbd9d7 .ligne { padding: 1.35rem 0; }
+.compo-71fbd9d7 .ligne+.ligne { border-top: 1px solid #17285935; }
+.compo-71fbd9d7 .ligne h3 { font: 400 clamp(1.65rem,3vw,2.5rem)/1.12 var(--titre); margin: 0 0 .7rem; color: #172859; }
+.compo-71fbd9d7 .ligne p { font: 400 1.05rem/1.55 var(--corps); margin: .2rem 0; max-width: 34ch; color: #172859; }
+.compo-71fbd9d7 .ligne .btn { display: inline-flex; background: #172859; color: #FFF5E2; margin-top: 1.25rem; min-height: 48px; align-items: center; justify-content: center; text-align: center; padding: 12px 18px; }
+.compo-71fbd9d7 .ligne a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
+@media(min-width:52rem) { .compo-71fbd9d7 .carnet { grid-template-columns: 1fr 1.08fr; align-items: stretch; }
+.compo-71fbd9d7 .couverture { border-radius: 50% 50% 0 .8rem / 48% 48% 0 .8rem; padding: 4rem 1.2rem 3rem; transform: rotate(-2deg); transform-origin: right bottom; z-index: -1; }
+.compo-71fbd9d7 .couverture svg { width: min(72%,20rem); }
+.compo-71fbd9d7 .couverture h2 { font-size: clamp(3.5rem,7vw,6.8rem); }
+.compo-71fbd9d7 .page { border-radius: 0 .8rem .8rem 0; padding-block: 2rem; background: linear-gradient(90deg,rgba(32,41,71,.06),transparent 6%),#fff; }
+.compo-71fbd9d7 .ligne { padding: 1.8rem 0; } }
+@media (prefers-reduced-motion: reduce) { .compo-71fbd9d7, .compo-71fbd9d7 *, .compo-71fbd9d7 *::before, .compo-71fbd9d7 *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -43,10 +44,10 @@
 </div>
 </header>
 <main>
-<section class="page-head"><div class="wrap"><h1>Venir chez My House</h1><p class="lede">Notre restaurant libanais se trouve à Gentilly.</p></div></section>
+<section class="page-head"><div class="wrap"><h1>Venir chez My House</h1><p class="lede">Restaurant libanais à Gentilly.</p></div></section>
 
-<section class="compo compo-803e2793" id="infos">
-<div class="carnet"><div class="couverture"><svg viewBox="0 0 300 235" aria-hidden="true"><path d="M24 225V131A126 126 0 0 1 276 131V225" fill="none" stroke="currentColor" stroke-width="3"></path><path d="M39 225V131A111 111 0 0 1 261 131V225" fill="none" stroke="currentColor" stroke-width="1.5"></path><g transform="translate(150 126)" fill="none" stroke="currentColor"><circle r="74" stroke-width="3"></circle><circle r="64" stroke-width="1.5"></circle><circle r="42" stroke-width="1.5"></circle><g fill="currentColor" stroke="none"><path d="M0-58Q12-38 0-29Q-12-38 0-58M58 0Q38 12 29 0Q38-12 58 0M0 58Q-12 38 0 29Q12 38 0 58M-58 0Q-38-12-29 0Q-38 12-58 0"></path><path d="M0-58Q12-38 0-29Q-12-38 0-58M58 0Q38 12 29 0Q38-12 58 0M0 58Q-12 38 0 29Q12 38 0 58M-58 0Q-38-12-29 0Q-38 12-58 0" transform="rotate(45)"></path><circle r="8"></circle></g></g></svg><h2>Gentilly</h2></div><div class="page"><div class="ligne"><h3>Adresse</h3><p>Numéro et rue à compléter.</p><p class="ville">Gentilly</p></div><div class="ligne"><h3>Horaires</h3><p>Jours et heures d’ouverture à compléter.</p></div><div class="ligne"><h3>Contact</h3><p>Téléphone à compléter.</p><p>Adresse e-mail à compléter.</p></div></div></div>
+<section class="compo compo-71fbd9d7" id="infos">
+<div class="carnet"><div class="couverture"><svg viewBox="0 0 300 235" aria-hidden="true"><path d="M24 225V131A126 126 0 0 1 276 131V225" fill="none" stroke="currentColor" stroke-width="3"></path><path d="M39 225V131A111 111 0 0 1 261 131V225" fill="none" stroke="currentColor" stroke-width="1.5"></path><g transform="translate(150 126)" fill="none" stroke="currentColor"><circle r="74" stroke-width="3"></circle><circle r="64" stroke-width="1.5"></circle><circle r="42" stroke-width="1.5"></circle><g fill="currentColor" stroke="none"><path d="M0-58Q12-38 0-29Q-12-38 0-58M58 0Q38 12 29 0Q38-12 58 0M0 58Q-12 38 0 29Q12 38 0 58M-58 0Q-38-12-29 0Q-38 12-58 0"></path><path d="M0-58Q12-38 0-29Q-12-38 0-58M58 0Q38 12 29 0Q38-12 58 0M0 58Q-12 38 0 29Q12 38 0 58M-58 0Q-38-12-29 0Q-38 12-58 0" transform="rotate(45)"></path><circle r="8"></circle></g></g></svg><h2>Gentilly</h2></div><div class="page"><div class="ligne"><h3>Avant de partir</h3><p>L’adresse exacte, les horaires et les coordonnées de My House ne sont pas encore disponibles sur ce site.</p></div><div class="ligne"><h3>Où chercher ?</h3><p>Vérifiez l’adresse et les horaires sur la fiche du restaurant avant de vous déplacer.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=My+House+restaurant+libanais+Gentilly">Chercher sur Google Maps</a></div></div></div>
 </section>
 
 <section class="cta"><div class="wrap"><h2>Un premier goût du Liban</h2><p>Découvrez les textures des mezzés dans le guide illustré.</p><a class="btn" href="carte.html#guide">Explorer les mezzés</a></div></section>
