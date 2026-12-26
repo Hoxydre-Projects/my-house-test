@@ -12,54 +12,62 @@
 <link rel="stylesheet" href="biblio/bouton-volet.css">
 <script type="module" src="biblio/pose.js"></script>
 <style>
-.compo-6999a073 { background: #F8CAD9; color: #172859; overflow: hidden; position: relative; padding: 0; }
-.compo-6999a073::before { content: ''; display: block; height: 16px; background: repeating-conic-gradient(#172859 0 25%,#FFF5E2 0 50%) 0 0/32px 32px; }
-.compo-6999a073 .nappe { max-width: 1560px; margin: auto; padding: clamp(16px,2.4vw,38px) clamp(18px,5vw,84px) clamp(30px,4vw,64px); }
-.compo-6999a073 .lieu { font: 700 clamp(.94rem,1.35vw,1.25rem)/1.4 var(--corps); color: #172859; padding-bottom: 12px; border-bottom: 2px solid #172859; }
-.compo-6999a073 .table { display: grid; gap: 12px; align-items: center; padding-top: 17px; }
-.compo-6999a073 .question { position: relative; z-index: 2; }
-.compo-6999a073 h1 { font: 400 clamp(2.6rem,11.2vw,6.7rem)/.98 var(--titre); letter-spacing: -.055em; color: #172859; margin: 0 0 16px; max-width: 10ch; }
-.compo-6999a073 .choix { display: flex; gap: 7px; flex-wrap: wrap; }
-.compo-6999a073 .choix label { position: relative; cursor: pointer; }
-.compo-6999a073 .choix input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
-.compo-6999a073 .choix span { display: flex; align-items: center; justify-content: center; min-height: 46px; border: 2px solid #172859; border-radius: 100px; padding: 8px clamp(10px,2.7vw,20px); font: 700 clamp(.8rem,2.9vw,1.04rem)/1.2 var(--corps); color: #172859; background: transparent; transition: transform .2s,background .2s; }
-.compo-6999a073 .choix label:hover span { transform: translateY(-3px); background: #FFF5E2; }
-.compo-6999a073 .choix input:checked+span { background: #172859; color: #FFF5E2; transform: rotate(-3deg); }
-.compo-6999a073 .choix input:focus-visible+span { outline: 3px solid #A81752; outline-offset: 4px; }
-.compo-6999a073 .service { position: relative; display: grid; justify-items: center; min-width: 0; }
-.compo-6999a073 .assiette { position: relative; width: min(85%,38vh,580px); aspect-ratio: 1; margin: 8px auto 0; }
-.compo-6999a073 .rotation, .compo-6999a073 .ceramique { position: absolute; inset: 0; border-radius: 50%; }
-.compo-6999a073 .rotation { transition: transform .75s cubic-bezier(.2,.72,.15,1.13); box-shadow: 8px 15px 0 #17285922,10px 24px 38px #69203B29; }
-.compo-6999a073 .ceramique { background: #FFF5E2; overflow: hidden; border: 2px solid #172859; }
-.compo-6999a073 .ceramique img { position: absolute; inset: 9.5%; width: 81%; height: 81%; border-radius: 50%; object-fit: cover; object-position: center; }
-.compo-6999a073 .ceramique svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.compo-6999a073 .repere { position: absolute; top: -4%; left: 44%; width: 12%; filter: drop-shadow(0 3px 2px #17285935); pointer-events: none; }
-.compo-6999a073 .table:has(.dore input:checked) .rotation { transform: rotate(120deg); }
-.compo-6999a073 .table:has(.vert input:checked) .rotation { transform: rotate(240deg); }
-.compo-6999a073 .credit { font: 500 .73rem/1.4 var(--corps); margin-top: 14px; color: #50354F; }
-.compo-6999a073 .reponse { position: relative; z-index: 2; max-width: 31rem; }
-.compo-6999a073 .creme { display: block; }
-.compo-6999a073 .croquant, .compo-6999a073 .frais { display: none; }
-.compo-6999a073 .table:has(.dore input:checked) .creme, .compo-6999a073 .table:has(.vert input:checked) .creme { display: none; }
-.compo-6999a073 .table:has(.dore input:checked) .croquant, .compo-6999a073 .table:has(.vert input:checked) .frais { display: block; }
-.compo-6999a073 .reponse>div { animation: compo-6999a073-servir .38s ease-out; }
-.compo-6999a073 .reponse h2 { font: 400 clamp(1.9rem,5vw,3.6rem)/1.05 var(--titre); letter-spacing: -.035em; margin: 0 0 8px; color: #951346; }
-.compo-6999a073 .reponse p { font: 500 clamp(1rem,1.3vw,1.16rem)/1.45 var(--corps); margin: 0 0 15px; color: #172859; max-width: 38ch; }
-.compo-6999a073 .reponse .btn { background: #172859; color: #FFF5E2; min-height: 48px; }
-.compo-6999a073 .reponse a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
-@keyframes compo-6999a073-servir { from { opacity: .3; transform: translateY(9px) rotate(-1deg); } to { opacity: 1; transform: none; } }
-@media(min-width:52rem) { .compo-6999a073 .table { grid-template-columns: minmax(0,1fr) minmax(0,1.13fr); grid-template-rows: auto auto; column-gap: 3%; row-gap: 25px; padding-top: clamp(30px,3.5vw,60px); }
-.compo-6999a073 .question { grid-column: 1; grid-row: 1; align-self: end; }
-.compo-6999a073 .service { grid-column: 2; grid-row: 1/3; }
-.compo-6999a073 .assiette { width: 100%; max-width: 680px; }
-.compo-6999a073 .reponse { grid-column: 1; grid-row: 2; align-self: start; min-height: 190px; }
-.compo-6999a073 .choix { gap: 10px; }
-.compo-6999a073 .choix span { padding: 12px 17px; font-size: clamp(.86rem,1.1vw,1.1rem); }
-.compo-6999a073 h1 { font-size: clamp(4rem,7.6vw,8rem); margin-bottom: 26px; }
-.compo-6999a073 .credit { justify-self: end; margin-right: 8%; } }
-@media(prefers-reduced-motion:reduce) { .compo-6999a073 .rotation, .compo-6999a073 .choix span { transition: none; }
-.compo-6999a073 .reponse>div { animation: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-6999a073, .compo-6999a073 *, .compo-6999a073 *::before, .compo-6999a073 *::after { animation: none !important; transition: none !important; } }
+.compo-1ef04f00 { background: #F8CAD9; color: #172859; overflow: hidden; position: relative; padding: 0; }
+.compo-1ef04f00::before { content: ''; display: block; height: 16px; background: repeating-conic-gradient(#172859 0 25%,#FFF5E2 0 50%) 0 0/32px 32px; }
+.compo-1ef04f00 .nappe { max-width: 1560px; margin: auto; padding: clamp(16px,2.4vw,38px) clamp(18px,5vw,84px) clamp(30px,4vw,64px); }
+.compo-1ef04f00 .lieu { font: 700 clamp(.94rem,1.35vw,1.25rem)/1.4 var(--corps); color: #172859; padding-bottom: 12px; border-bottom: 2px solid #172859; }
+.compo-1ef04f00 .table { display: grid; gap: 12px; align-items: center; padding-top: 17px; }
+.compo-1ef04f00 .question { position: relative; z-index: 2; }
+.compo-1ef04f00 h1 { font: 400 clamp(2.6rem,11.2vw,6.7rem)/.98 var(--titre); letter-spacing: -.055em; color: #172859; margin: 0 0 12px; max-width: 10ch; }
+.compo-1ef04f00 .invitation { font: 500 clamp(1rem,1.4vw,1.2rem)/1.4 var(--corps); margin: 0 0 16px; color: #172859; max-width: 38ch; }
+.compo-1ef04f00 .choix { display: flex; gap: 7px; flex-wrap: wrap; }
+.compo-1ef04f00 .choix label { position: relative; cursor: pointer; }
+.compo-1ef04f00 .choix input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.compo-1ef04f00 .choix span { display: flex; align-items: center; justify-content: center; min-height: 46px; border: 2px solid #172859; border-radius: 100px; padding: 8px clamp(10px,2.7vw,20px); font: 700 clamp(.8rem,2.9vw,1.04rem)/1.2 var(--corps); color: #172859; background: transparent; transition: transform .2s,background .2s; }
+.compo-1ef04f00 .choix label:hover span { transform: translateY(-3px); background: #FFF5E2; }
+.compo-1ef04f00 .choix input:checked+span { background: #172859; color: #FFF5E2; transform: rotate(-3deg); }
+.compo-1ef04f00 .choix input:focus-visible+span { outline: 3px solid #A81752; outline-offset: 4px; }
+.compo-1ef04f00 .service { position: relative; display: grid; justify-items: center; min-width: 0; }
+.compo-1ef04f00 .assiette { position: relative; width: min(85%,35vh,580px); aspect-ratio: 1; margin: 8px auto 0; }
+.compo-1ef04f00 .rotation, .compo-1ef04f00 .ceramique { position: absolute; inset: 0; border-radius: 50%; }
+.compo-1ef04f00 .rotation { transition: transform .75s cubic-bezier(.2,.72,.15,1.13); box-shadow: 8px 15px 0 #17285922,10px 24px 38px #69203B29; }
+.compo-1ef04f00 .ceramique { background: #FFF5E2; overflow: hidden; border: 2px solid #172859; cursor: grab; }
+.compo-1ef04f00 .ceramique.vif { cursor: grabbing; }
+.compo-1ef04f00 .mets { position: absolute; inset: 9.5%; border-radius: 50%; overflow: hidden; background: #FFF5E2; }
+.compo-1ef04f00 .part { position: absolute; inset: 0; display: block; clip-path: polygon(50% 50%,0 21.1325%,0 0,100% 0,100% 21.1325%); transform-origin: 50% 50%; cursor: pointer; }
+.compo-1ef04f00 .part img { display: block; position: absolute; top: 0; left: 0; width: 100%; height: 50%; object-fit: cover; object-position: center; pointer-events: none; user-select: none; }
+.compo-1ef04f00 .houmous { transform: rotate(0deg); }
+.compo-1ef04f00 .falafels { transform: rotate(-120deg); }
+.compo-1ef04f00 .taboule { transform: rotate(120deg); }
+.compo-1ef04f00 .ceramique svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.compo-1ef04f00 .repere { position: absolute; top: 1%; left: 44%; width: 12%; filter: drop-shadow(0 3px 2px #17285935); pointer-events: none; }
+.compo-1ef04f00 .table:has(.dore input:checked) .rotation { transform: rotate(120deg); }
+.compo-1ef04f00 .table:has(.vert input:checked) .rotation { transform: rotate(240deg); }
+.compo-1ef04f00 .credit { font: 500 .82rem/1.4 var(--corps); margin-top: 15px; color: #50354F; text-align: center; text-wrap: balance; }
+.compo-1ef04f00 .reponse { position: relative; z-index: 2; max-width: 31rem; }
+.compo-1ef04f00 .creme { display: block; }
+.compo-1ef04f00 .croquant, .compo-1ef04f00 .frais { display: none; }
+.compo-1ef04f00 .table:has(.dore input:checked) .creme, .compo-1ef04f00 .table:has(.vert input:checked) .creme { display: none; }
+.compo-1ef04f00 .table:has(.dore input:checked) .croquant, .compo-1ef04f00 .table:has(.vert input:checked) .frais { display: block; }
+.compo-1ef04f00 .reponse>div { animation: compo-1ef04f00-servir .38s ease-out; }
+.compo-1ef04f00 .reponse h2 { font: 400 clamp(1.9rem,5vw,3.6rem)/1.05 var(--titre); letter-spacing: -.035em; margin: 0 0 8px; color: #951346; }
+.compo-1ef04f00 .reponse p { font: 500 clamp(1rem,1.3vw,1.16rem)/1.45 var(--corps); margin: 0 0 15px; color: #172859; max-width: 38ch; }
+.compo-1ef04f00 .reponse .btn { background: #172859; color: #FFF5E2; min-height: 48px; }
+.compo-1ef04f00 .reponse a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
+@keyframes compo-1ef04f00-servir { from { opacity: .3; transform: translateY(9px) rotate(-1deg); } to { opacity: 1; transform: none; } }
+@media(min-width:52rem) { .compo-1ef04f00 .table { grid-template-columns: minmax(0,1fr) minmax(0,1.13fr); grid-template-rows: auto auto; column-gap: 3%; row-gap: 25px; padding-top: clamp(30px,3.5vw,60px); }
+.compo-1ef04f00 .question { grid-column: 1; grid-row: 1; align-self: end; }
+.compo-1ef04f00 .service { grid-column: 2; grid-row: 1/3; }
+.compo-1ef04f00 .assiette { width: 100%; max-width: 680px; }
+.compo-1ef04f00 .reponse { grid-column: 1; grid-row: 2; align-self: start; min-height: 190px; }
+.compo-1ef04f00 .choix { gap: 10px; }
+.compo-1ef04f00 .choix span { padding: 12px 17px; font-size: clamp(.86rem,1.1vw,1.1rem); }
+.compo-1ef04f00 h1 { font-size: clamp(4rem,7.6vw,8rem); margin-bottom: 18px; }
+.compo-1ef04f00 .invitation { margin-bottom: 22px; }
+.compo-1ef04f00 .credit { font-size: .9rem; } }
+@media(prefers-reduced-motion:reduce) { .compo-1ef04f00 .rotation, .compo-1ef04f00 .choix span { transition: none; }
+.compo-1ef04f00 .reponse>div { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-1ef04f00, .compo-1ef04f00 *, .compo-1ef04f00 *::before, .compo-1ef04f00 *::after { animation: none !important; transition: none !important; } }
 .compo-a49bfd61 { background: #172859; color: #FFF5E2; padding: clamp(42px,7vw,118px) clamp(20px,6vw,100px); overflow: hidden; }
 .compo-a49bfd61 .planche { max-width: 1310px; margin: auto; display: grid; align-items: center; gap: 34px; }
 .compo-a49bfd61 .portrait { position: relative; max-width: 480px; width: 92%; margin: auto; }
@@ -84,37 +92,37 @@
 .compo-45bc7eba .ticket svg { width: 10%; max-width: 125px; flex-shrink: 0; }
 .compo-45bc7eba .ticket a { margin-left: auto; } }
 @media (prefers-reduced-motion: reduce) { .compo-45bc7eba, .compo-45bc7eba *, .compo-45bc7eba *::before, .compo-45bc7eba *::after { animation: none !important; transition: none !important; } }
-.compo-e74f2ad5 { background: #F8CAD9; color: #172859; overflow: hidden; padding: clamp(48px,7vw,115px) 18px; }
-.compo-e74f2ad5 .partage { max-width: 1450px; margin: auto; text-align: center; }
-.compo-e74f2ad5 .partage h2 { font: 400 clamp(3rem,9.2vw,9.5rem)/.98 var(--titre); letter-spacing: -.05em; color: #172859; margin: 0 auto 24px; max-width: 15ch; }
-.compo-e74f2ad5 .partage p { font: 500 clamp(1.04rem,1.6vw,1.32rem)/1.55 var(--corps); max-width: 48ch; margin: 0 auto 30px; color: #172859; }
-.compo-e74f2ad5 .four { position: relative; width: min(100%,1060px); margin: 0 auto; aspect-ratio: 1.36; isolation: isolate; }
-.compo-e74f2ad5 .galette { position: absolute; inset: 0; cursor: pointer; display: block; z-index: 1; }
-.compo-e74f2ad5 .galette input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
-.compo-e74f2ad5 .moitie { position: absolute; inset: 0 0 28px; display: block; transition: transform .72s cubic-bezier(.2,.75,.18,1); }
-.compo-e74f2ad5 .moitie img { width: 100%; height: 100%; object-fit: cover; border-radius: 49% 51% 47% 53%/55% 50% 50% 45%; display: block; }
-.compo-e74f2ad5 .gauche { clip-path: polygon(0 0,51% 0,48% 14%,53% 23%,49% 36%,52% 48%,47% 60%,51% 70%,48% 83%,52% 100%,0 100%); }
-.compo-e74f2ad5 .droite { clip-path: polygon(50.8% 0,100% 0,100% 100%,51.8% 100%,47.8% 83%,50.8% 70%,46.8% 60%,51.8% 48%,48.8% 36%,52.8% 23%,47.8% 14%); }
-.compo-e74f2ad5 .geste { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%) rotate(-3deg); display: inline-flex; align-items: center; justify-content: center; background: #172859; color: #FFF5E2; border-radius: 100px; min-height: 50px; padding: 12px 22px; font: 700 1rem/1.25 var(--corps); white-space: nowrap; transition: transform .2s; }
-.compo-e74f2ad5 .galette:hover .geste { transform: translateX(-50%) rotate(0); }
-.compo-e74f2ad5 .galette input:focus-visible~.geste, .compo-e74f2ad5 .dedans a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
-.compo-e74f2ad5 .ouvert { display: none; }
-.compo-e74f2ad5 .galette:has(input:checked) .gauche { transform: translateX(-32%) rotate(-11deg); }
-.compo-e74f2ad5 .galette:has(input:checked) .droite { transform: translateX(32%) rotate(11deg); }
-.compo-e74f2ad5 .galette:has(input:checked) .ferme { display: none; }
-.compo-e74f2ad5 .galette:has(input:checked) .ouvert { display: inline; }
-.compo-e74f2ad5 .dedans { position: absolute; top: 44%; left: 50%; transform: translate(-50%,-50%); opacity: 1; z-index: 0; }
-.compo-e74f2ad5 .four:has(input:checked) .dedans, .compo-e74f2ad5 .dedans:focus-within { z-index: 2; }
-.compo-e74f2ad5 .four:has(input:checked) .dedans { animation: compo-e74f2ad5-decouvrir .3s ease-out .28s backwards; }
-@keyframes compo-e74f2ad5-decouvrir { from { opacity: 0; } to { opacity: 1; } }
-.compo-e74f2ad5 .dedans .btn { background: #A81752; color: #FFF5E2; min-height: 50px; white-space: nowrap; padding: 12px 20px; }
-.compo-e74f2ad5 .source { display: block; font: 500 .78rem/1.4 var(--corps); margin-top: 24px; color: #50354F; }
-@media(min-width:52rem) { .compo-e74f2ad5 .four { aspect-ratio: 2.05; }
-.compo-e74f2ad5 .galette:has(input:checked) .gauche { transform: translateX(-21%) rotate(-9deg); }
-.compo-e74f2ad5 .galette:has(input:checked) .droite { transform: translateX(21%) rotate(9deg); }
-.compo-e74f2ad5 .geste { font-size: 1.2rem; padding: 17px 30px; } }
-@media(prefers-reduced-motion:reduce) { .compo-e74f2ad5 .moitie, .compo-e74f2ad5 .geste, .compo-e74f2ad5 .dedans { transition: none!important; animation: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-e74f2ad5, .compo-e74f2ad5 *, .compo-e74f2ad5 *::before, .compo-e74f2ad5 *::after { animation: none !important; transition: none !important; } }
+.compo-a3bb9fa0 { background: #F8CAD9; color: #172859; overflow: hidden; padding: clamp(48px,7vw,115px) 18px; }
+.compo-a3bb9fa0 .partage { max-width: 1450px; margin: auto; text-align: center; }
+.compo-a3bb9fa0 .partage h2 { font: 400 clamp(3rem,9.2vw,9.5rem)/.98 var(--titre); letter-spacing: -.05em; color: #172859; margin: 0 auto 24px; max-width: 15ch; }
+.compo-a3bb9fa0 .partage p { font: 500 clamp(1.04rem,1.6vw,1.32rem)/1.55 var(--corps); max-width: 48ch; margin: 0 auto 30px; color: #172859; }
+.compo-a3bb9fa0 .four { position: relative; width: min(100%,1060px); margin: 0 auto; aspect-ratio: 1.36; isolation: isolate; }
+.compo-a3bb9fa0 .galette { position: absolute; inset: 0; cursor: pointer; display: block; z-index: 1; }
+.compo-a3bb9fa0 .galette input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.compo-a3bb9fa0 .moitie { position: absolute; inset: 0 0 28px; display: block; transition: transform .72s cubic-bezier(.2,.75,.18,1); }
+.compo-a3bb9fa0 .moitie img { width: 100%; height: 100%; object-fit: cover; border-radius: 49% 51% 47% 53%/55% 50% 50% 45%; display: block; }
+.compo-a3bb9fa0 .gauche { clip-path: polygon(0 0,51% 0,48% 14%,53% 23%,49% 36%,52% 48%,47% 60%,51% 70%,48% 83%,52% 100%,0 100%); }
+.compo-a3bb9fa0 .droite { clip-path: polygon(50.8% 0,100% 0,100% 100%,51.8% 100%,47.8% 83%,50.8% 70%,46.8% 60%,51.8% 48%,48.8% 36%,52.8% 23%,47.8% 14%); }
+.compo-a3bb9fa0 .geste { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%) rotate(-3deg); display: inline-flex; align-items: center; justify-content: center; background: #172859; color: #FFF5E2; border-radius: 100px; min-height: 50px; padding: 12px 22px; font: 700 1rem/1.25 var(--corps); white-space: nowrap; transition: transform .2s; }
+.compo-a3bb9fa0 .galette:hover .geste { transform: translateX(-50%) rotate(0); }
+.compo-a3bb9fa0 .galette input:focus-visible~.geste, .compo-a3bb9fa0 .dedans a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
+.compo-a3bb9fa0 .ouvert { display: none; }
+.compo-a3bb9fa0 .galette:has(input:checked) .gauche { transform: translateX(-32%) rotate(-11deg); }
+.compo-a3bb9fa0 .galette:has(input:checked) .droite { transform: translateX(32%) rotate(11deg); }
+.compo-a3bb9fa0 .galette:has(input:checked) .ferme { display: none; }
+.compo-a3bb9fa0 .galette:has(input:checked) .ouvert { display: inline; }
+.compo-a3bb9fa0 .dedans { position: absolute; top: 44%; left: 50%; transform: translate(-50%,-50%); opacity: 1; z-index: 0; }
+.compo-a3bb9fa0 .four:has(input:checked) .dedans, .compo-a3bb9fa0 .dedans:focus-within { z-index: 2; }
+.compo-a3bb9fa0 .four:has(input:checked) .dedans { animation: compo-a3bb9fa0-decouvrir .3s ease-out .28s backwards; }
+@keyframes compo-a3bb9fa0-decouvrir { from { opacity: 0; } to { opacity: 1; } }
+.compo-a3bb9fa0 .dedans .btn { background: #A81752; color: #FFF5E2; min-height: 50px; white-space: nowrap; padding: 12px 20px; }
+.compo-a3bb9fa0 .source { display: block; font: 500 .78rem/1.4 var(--corps); margin-top: 24px; color: #50354F; }
+@media(min-width:52rem) { .compo-a3bb9fa0 .four { aspect-ratio: 2.05; }
+.compo-a3bb9fa0 .galette:has(input:checked) .gauche { transform: translateX(-21%) rotate(-9deg); }
+.compo-a3bb9fa0 .galette:has(input:checked) .droite { transform: translateX(21%) rotate(9deg); }
+.compo-a3bb9fa0 .geste { font-size: 1.2rem; padding: 17px 30px; } }
+@media(prefers-reduced-motion:reduce) { .compo-a3bb9fa0 .moitie, .compo-a3bb9fa0 .geste, .compo-a3bb9fa0 .dedans { transition: none!important; animation: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-a3bb9fa0, .compo-a3bb9fa0 *, .compo-a3bb9fa0 *::before, .compo-a3bb9fa0 *::after { animation: none !important; transition: none !important; } }
 .compo-7bea86d3 { background: #213E83; color: #FFF5E2; padding: clamp(48px,7vw,112px) clamp(20px,6vw,104px); overflow: hidden; }
 .compo-7bea86d3 .atelier { max-width: 1300px; margin: auto; display: grid; gap: 28px; align-items: center; }
 .compo-7bea86d3 .consigne h2 { font: 400 clamp(2.8rem,7.8vw,8rem)/.99 var(--titre); letter-spacing: -.05em; color: #FFF5E2; margin: 0 0 22px; max-width: 11ch; }
@@ -158,8 +166,8 @@
 </div>
 </header>
 <main>
-<section class="compo compo-6999a073" id="envies">
-<div class="nappe"><div class="lieu">Restaurant libanais à Gentilly</div><div class="table"><div class="question"><h1>Vous êtes plutôt…</h1><div class="choix" role="radiogroup" aria-label="Votre envie du moment"><label class="doux"><input type="radio" name="envie" checked=""><span>Crémeux</span></label><label class="dore"><input type="radio" name="envie"><span>Croustillant</span></label><label class="vert"><input type="radio" name="envie"><span>Tout frais</span></label></div></div><div class="service"><div class="assiette"><div class="rotation"><div class="ceramique" data-geste="tourne"><img src="images/mezzes.svg" alt="Assiette de mezzés avec du houmous, des falafels et du pain" width="1280" height="853"><svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="187" fill="none" stroke="#213E83" stroke-width="3"></circle><circle cx="200" cy="200" r="178" fill="none" stroke="#213E83" stroke-width="11" stroke-dasharray="3 13"></circle><circle cx="200" cy="200" r="166" fill="none" stroke="#213E83" stroke-width="2"></circle></svg></div></div><svg class="repere" viewBox="0 0 64 60" aria-hidden="true"><path d="M5 5Q32 13 59 5L32 54Z" fill="#A81752" stroke="#FFF5E2" stroke-width="4"></path></svg></div><span class="credit">Photo d’illustration</span></div><div class="reponse" aria-live="polite"><div class="creme"><h2>Le houmous !</h2><p>Des pois chiches, du sésame et du citron. Gardez un bout de pain pour finir l’assiette.</p><a class="btn" href="carte.html#houmous">Découvrir le houmous</a></div><div class="croquant"><h2>Les falafels !</h2><p>La croûte craque sous la dent. À l’intérieur, les pois chiches ou les fèves restent tendres.</p><a class="btn" href="carte.html#falafels">Découvrir les falafels</a></div><div class="frais"><h2>Le taboulé !</h2><p>Du persil à pleines poignées, un peu de boulgour et le jus du citron.</p><a class="btn" href="carte.html#taboule">Découvrir le taboulé</a></div></div></div></div>
+<section class="compo compo-1ef04f00" id="envies">
+<div class="nappe"><div class="lieu">Restaurant libanais à Gentilly</div><div class="table"><div class="question"><h1>Vous êtes plutôt…</h1><p class="invitation">Faites tourner l’assiette pour découvrir un mezzé.</p><div class="choix" role="radiogroup" aria-label="Votre envie du moment"><label class="doux"><input id="envie-creme" type="radio" name="envie" checked=""><span>Crémeux</span></label><label class="dore"><input id="envie-dore" type="radio" name="envie"><span>Croustillant</span></label><label class="vert"><input id="envie-vert" type="radio" name="envie"><span>Tout frais</span></label></div></div><div class="service"><div class="assiette"><div class="rotation"><div class="ceramique" data-geste="tourne"><div class="mets"><label class="part houmous" for="envie-creme"><img src="images/bolhoumous.svg" alt="Houmous à l’huile d’olive" width="1280" height="853"></label><label class="part falafels" for="envie-dore"><img src="images/falafelsdores.svg" alt="Falafels dorés" width="1280" height="853"></label><label class="part taboule" for="envie-vert"><img src="images/taboule.svg" alt="Taboulé au persil et à la tomate" width="1280" height="731"></label><svg class="separations" viewBox="0 0 400 400" aria-hidden="true"><path d="M26.795 100L200 200L373.205 100M200 200V400" fill="none" stroke="#FFF5E2" stroke-width="5"></path><circle cx="200" cy="200" r="7" fill="#FFF5E2"></circle></svg></div><svg class="bord" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="187" fill="none" stroke="#213E83" stroke-width="3"></circle><circle cx="200" cy="200" r="178" fill="none" stroke="#213E83" stroke-width="11" stroke-dasharray="3 13"></circle><circle cx="200" cy="200" r="166" fill="none" stroke="#213E83" stroke-width="2"></circle></svg></div></div><svg class="repere" viewBox="0 0 64 60" aria-hidden="true"><path d="M5 5Q32 13 59 5L32 54Z" fill="#A81752" stroke="#FFF5E2" stroke-width="4"></path></svg></div><span class="credit">Suggestions illustrées · Carte du restaurant à confirmer</span></div><div class="reponse" aria-live="polite"><div class="creme"><h2>Le houmous !</h2><p>Des pois chiches, du sésame et du citron. Gardez un bout de pain pour finir l’assiette.</p><a class="btn" href="carte.html#houmous">Découvrir le houmous</a></div><div class="croquant"><h2>Les falafels !</h2><p>La croûte craque sous la dent. À l’intérieur, les pois chiches ou les fèves restent tendres.</p><a class="btn" href="carte.html#falafels">Découvrir les falafels</a></div><div class="frais"><h2>Le taboulé !</h2><p>Du persil à pleines poignées, un peu de boulgour et le jus du citron.</p><a class="btn" href="carte.html#taboule">Découvrir le taboulé</a></div></div></div></div>
 </section>
 
 <section class="compo compo-a49bfd61" id="bouchee">
@@ -170,19 +178,19 @@
 <div class="ticket"><svg viewBox="0 0 118 88" aria-hidden="true"><path d="M10 39Q59 4 108 39L98 65Q60 89 20 65Z" fill="#F8CAD9" stroke="#172859" stroke-width="3"></path><ellipse cx="59" cy="39" rx="49" ry="18" fill="#FFF5E2" stroke="#172859" stroke-width="3"></ellipse><path d="M23 39Q38 23 58 34T95 36M29 43Q60 57 87 42" fill="none" stroke="#A81752" stroke-width="3" stroke-linecap="round"></path><path d="M50 29Q36 18 46 9M64 25Q76 16 67 5" fill="none" stroke="#172859" stroke-width="3" stroke-linecap="round"></path></svg><div><span>My House · Gentilly</span><h2>On se retrouve où ?</h2></div><a class="btn" href="venir.html">Venir chez My House</a></div>
 </section>
 
-<section class="compo compo-e74f2ad5" id="partage">
-<div class="partage"><h2>Le pain, on le partage !</h2><p>Au Liban, les petits plats du mezzé se posent au milieu de la table. Le pain passe de main en main.</p><div class="four"><label class="galette"><input type="checkbox" aria-label="Rompre le pain pour découvrir la carte"><span class="moitie gauche"><img src="images/pain.svg" alt="Pains ronds gonflés, dorés et parsemés de graines" width="1280" height="853" loading="lazy"></span><span class="moitie droite" aria-hidden="true"><img src="images/pain.svg" alt="Pain" width="1280" height="853" loading="lazy"></span><span class="geste"><span class="ferme">Rompre le pain</span><span class="ouvert">Rapprocher les morceaux</span></span></label><div class="dedans"><a class="btn" href="carte.html">Voir la carte</a></div></div><span class="source">Photo d’illustration</span></div>
+<section class="compo compo-a3bb9fa0" id="partage">
+<div class="partage"><h2>Le pain, on le partage !</h2><p>Au Liban, les petits plats du mezzé se posent au milieu de la table. Le pain passe de main en main.</p><div class="four"><label class="galette"><input type="checkbox" aria-label="Rompre le pain pour découvrir la carte"><span class="moitie gauche"><img src="images/pain.svg" alt="Pains ronds gonflés, dorés et parsemés de graines" width="1280" height="853" loading="lazy"></span><span class="moitie droite" aria-hidden="true"><img src="images/pain.svg" alt="Pain" width="1280" height="853" loading="lazy"></span><span class="geste"><span class="ferme">Rompre le pain</span><span class="ouvert">Rapprocher les morceaux</span></span></label><div class="dedans"><a class="btn" href="carte.html">Voir la carte</a></div></div><span class="source">Photo d’illustration</span><p><a href="index.html#atelier">Former une cuillère en pain</a></p></div>
+</section>
+
+<section class="compo compo-7bea86d3" id="atelier">
+<div class="atelier"><div class="consigne"><h2>Une cuillère en pain</h2><p>Un morceau de pain libanais souple, le pouce et l’index. Vous avez tout ce qu’il faut.</p><div class="gestes" role="radiogroup" aria-label="Les gestes pour former une bouchée"><label><input type="radio" name="pliage" checked=""><span>Déchirer</span></label><label><input type="radio" name="pliage"><span>Plier</span></label><label><input type="radio" name="pliage"><span>Ramasser</span></label></div></div><div class="demonstration"><svg viewBox="0 0 360 300" aria-hidden="true"><ellipse cx="180" cy="153" rx="154" ry="138" fill="#FFF5E2"></ellipse><ellipse cx="180" cy="153" rx="141" ry="125" fill="none" stroke="#213E83" stroke-width="3"></ellipse><ellipse cx="180" cy="153" rx="131" ry="115" fill="none" stroke="#213E83" stroke-width="7" stroke-dasharray="3 12"></ellipse><g class="plat"><path d="M89 179Q106 121 170 123C250 115 293 179 249 213Q197 249 134 222Q79 213 89 179Z" fill="#DDA755"></path><path d="M116 176Q145 140 201 155T221 204Q186 224 148 201" fill="none" stroke="#FFF1CC" stroke-width="11" stroke-linecap="round"></path><path d="M134 184Q165 164 193 183" fill="none" stroke="#AF651E" stroke-width="5" stroke-linecap="round"></path></g><g class="pain"><path d="M91 110Q122 63 191 64L213 77L226 74L245 92L237 109L248 122L231 137L224 157L204 162L195 181L170 174L153 186Q103 165 91 110Z" fill="#E6AD60" stroke="#784220" stroke-width="3" stroke-linejoin="round"></path><path d="M104 112Q148 109 176 132Q206 147 224 151L203 164L194 179L172 172L154 183Q118 170 104 112Z" fill="#FFDA93"></path><g fill="#A75D29"><ellipse cx="137" cy="94" rx="8" ry="4"></ellipse><ellipse cx="168" cy="111" rx="5" ry="3"></ellipse><ellipse cx="201" cy="94" rx="9" ry="4"></ellipse><ellipse cx="151" cy="150" rx="6" ry="3"></ellipse></g><path class="pli" d="M109 112Q149 107 181 134T232 139Q213 196 157 185Q120 173 109 112Z" fill="#F6C67D" stroke="#784220" stroke-width="3"></path><path class="creux" d="M124 119Q165 112 205 143Q164 169 124 119Z" fill="#A75D29"></path><path class="cuilleree" d="M131 125Q145 98 177 112Q206 115 210 141Q165 164 131 125Z" fill="#FFE9B9" stroke="#B97732" stroke-width="2"></path></g></svg><div class="conseil" aria-live="polite"><p class="prendre">Détachez un morceau assez large pour couvrir le bout de deux doigts.</p><p class="plier">Pincez un bord entre le pouce et l’index. Gardez le milieu creux, comme une petite cuillère.</p><p class="cueillir">Glissez le bord du pain sous le houmous, puis rapprochez les doigts pour retenir la bouchée.</p></div></div></div>
 </section>
 
 <section class="section" id="sesame" data-biblio="lens"><div class="wrap">
 <div class="split"><figure><img src="images/sesame.svg" alt="Sesame" width="1280" height="719" loading="lazy"></figure><div><h2>Du sésame dans le houmous ?</h2><p>Regardez ces petites graines dorées. Une fois broyées, elles donnent une pâte onctueuse appelée <strong>tahini</strong>.</p><p>C’est elle qui apporte au houmous ce petit goût de noisette. Le citron vient équilibrer la richesse du sésame.</p><p>Photo d’illustration.</p></div></div>
 </div></section>
 
-<section class="compo compo-7bea86d3" id="atelier">
-<div class="atelier"><div class="consigne"><h2>Une cuillère en pain</h2><p>Un morceau de pain libanais souple, le pouce et l’index. Vous avez tout ce qu’il faut.</p><div class="gestes" role="radiogroup" aria-label="Les gestes pour former une bouchée"><label><input type="radio" name="pliage" checked=""><span>Déchirer</span></label><label><input type="radio" name="pliage"><span>Plier</span></label><label><input type="radio" name="pliage"><span>Ramasser</span></label></div></div><div class="demonstration"><svg viewBox="0 0 360 300" aria-hidden="true"><ellipse cx="180" cy="153" rx="154" ry="138" fill="#FFF5E2"></ellipse><ellipse cx="180" cy="153" rx="141" ry="125" fill="none" stroke="#213E83" stroke-width="3"></ellipse><ellipse cx="180" cy="153" rx="131" ry="115" fill="none" stroke="#213E83" stroke-width="7" stroke-dasharray="3 12"></ellipse><g class="plat"><path d="M89 179Q106 121 170 123C250 115 293 179 249 213Q197 249 134 222Q79 213 89 179Z" fill="#DDA755"></path><path d="M116 176Q145 140 201 155T221 204Q186 224 148 201" fill="none" stroke="#FFF1CC" stroke-width="11" stroke-linecap="round"></path><path d="M134 184Q165 164 193 183" fill="none" stroke="#AF651E" stroke-width="5" stroke-linecap="round"></path></g><g class="pain"><path d="M91 110Q122 63 191 64L213 77L226 74L245 92L237 109L248 122L231 137L224 157L204 162L195 181L170 174L153 186Q103 165 91 110Z" fill="#E6AD60" stroke="#784220" stroke-width="3" stroke-linejoin="round"></path><path d="M104 112Q148 109 176 132Q206 147 224 151L203 164L194 179L172 172L154 183Q118 170 104 112Z" fill="#FFDA93"></path><g fill="#A75D29"><ellipse cx="137" cy="94" rx="8" ry="4"></ellipse><ellipse cx="168" cy="111" rx="5" ry="3"></ellipse><ellipse cx="201" cy="94" rx="9" ry="4"></ellipse><ellipse cx="151" cy="150" rx="6" ry="3"></ellipse></g><path class="pli" d="M109 112Q149 107 181 134T232 139Q213 196 157 185Q120 173 109 112Z" fill="#F6C67D" stroke="#784220" stroke-width="3"></path><path class="creux" d="M124 119Q165 112 205 143Q164 169 124 119Z" fill="#A75D29"></path><path class="cuilleree" d="M131 125Q145 98 177 112Q206 115 210 141Q165 164 131 125Z" fill="#FFE9B9" stroke="#B97732" stroke-width="2"></path></g></svg><div class="conseil" aria-live="polite"><p class="prendre">Détachez un morceau assez large pour couvrir le bout de deux doigts.</p><p class="plier">Pincez un bord entre le pouce et l’index. Gardez le milieu creux, comme une petite cuillère.</p><p class="cueillir">Glissez le bord du pain sous le houmous, puis rapprochez les doigts pour retenir la bouchée.</p></div></div></div>
-</section>
-
-<section class="section" id="repas"><div class="wrap">
+<section class="section alt" id="repas"><div class="wrap">
 <div class="section-head"><h2>Avant de choisir vos mezzés</h2></div>
 <div class="questions"><details><summary>Un mezzé, c’est une entrée ou un repas ?</summary><p>Le mot désigne un assortiment de petits plats. On peut en goûter quelques-uns avant la suite ou en faire tout le repas.</p></details><details><summary>Le taboulé libanais contient-il beaucoup de semoule ?</summary><p>C’est le persil qui domine. On y ajoute un peu de boulgour, du blé concassé, plutôt que de la semoule.</p></details><details><summary>Que vérifier en cas d’allergie ?</summary><p>Le tahini contient du sésame et le boulgour contient du gluten. Demandez au restaurant de confirmer les ingrédients et les risques de contact avec votre allergène avant de commander.</p></details></div>
 </div></section>

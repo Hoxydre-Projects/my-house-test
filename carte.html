@@ -11,65 +11,66 @@
 <script src="kit.js" defer></script>
 <link rel="stylesheet" href="biblio/bouton-volet.css">
 <style>
-.compo-fea48d83 { background: #A81752; color: #FFF5E2; padding: clamp(1.5rem,3.4vw,3.5rem) 5%; overflow: hidden; }
-.compo-fea48d83 .pliant { max-width: 75rem; margin: auto; perspective: 1200px; }
-.compo-fea48d83 details { background: #FFF5E2; color: #172859; box-shadow: 0 .85rem 0 -.4rem #F8CAD9; border-radius: .65rem; overflow: hidden; }
-.compo-fea48d83 summary { display: flex; flex-direction: column; align-items: center; gap: .85rem; padding: 1.55rem 1.1rem; cursor: pointer; text-align: center; list-style: none; background: linear-gradient(90deg,transparent 49.6%,rgba(32,41,71,.07) 50%,transparent 52%); }
-.compo-fea48d83 summary::-webkit-details-marker { display: none; }
-.compo-fea48d83 summary svg { width: 3.5rem; color: #A81752; transition: transform .5s ease; flex-shrink: 0; }
-.compo-fea48d83 summary:hover svg, .compo-fea48d83 details[open] svg { transform: rotate(45deg); }
-.compo-fea48d83 summary span:first-of-type { font: 400 clamp(1.8rem,3.9vw,3.8rem)/1.06 var(--titre); max-width: 18ch; text-wrap: balance; }
-.compo-fea48d83 .ouvrir, .compo-fea48d83 .fermer { font: 700 1rem/1.4 var(--corps); text-decoration: underline; text-underline-offset: .32em; padding: .7rem; color: #82123E; }
-.compo-fea48d83 .fermer, .compo-fea48d83 details[open] .ouvrir { display: none; }
-.compo-fea48d83 details[open] .fermer { display: block; }
-.compo-fea48d83 summary:focus-visible { outline: 3px solid #A81752; outline-offset: -7px; }
-.compo-fea48d83 .feuillet { padding: clamp(1.3rem,3vw,2.6rem); background: #F8CAD9; border-top: 2px dashed #A81752; transform-origin: top; display: grid; gap: 1.5rem; }
-.compo-fea48d83 .feuillet h2 { font: 400 clamp(1.6rem,2.6vw,2.6rem)/1.15 var(--titre); margin: 0; color: #172859; }
-.compo-fea48d83 .feuillet h2 span { display: block; font: 500 1.65rem/1.5 var(--corps); color: #A81752; margin-bottom: .3rem; }
-.compo-fea48d83 .feuillet p { max-width: 35ch; margin: .6rem 0; line-height: 1.55; color: #172859; }
-@media(min-width:52rem) { .compo-fea48d83 summary { flex-direction: row; justify-content: space-between; text-align: left; padding: 1.8rem 3rem; gap: 2rem; }
-.compo-fea48d83 summary svg { width: 5rem; }
-.compo-fea48d83 .ouvrir, .compo-fea48d83 .fermer { max-width: 13rem; text-align: center; }
-.compo-fea48d83 .feuillet { grid-template-columns: 1fr 1.25fr .8fr; gap: 4%; } }
-@media(prefers-reduced-motion:no-preference) { .compo-fea48d83 details[open] .feuillet { animation: compo-fea48d83-deplier .4s ease-out; }
-@keyframes compo-fea48d83-deplier { from { transform: perspective(900px) rotateX(-35deg); opacity: .45; } to { transform: none; opacity: 1; } } }
-@media(prefers-reduced-motion:reduce) { .compo-fea48d83 summary svg { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-fea48d83, .compo-fea48d83 *, .compo-fea48d83 *::before, .compo-fea48d83 *::after { animation: none !important; transition: none !important; } }
-.compo-62e638b1 { padding: clamp(2.7rem,5vw,5.5rem) 5%; background: var(--fond); color: #172859; }
-.compo-62e638b1 .guide { max-width: 82rem; margin: auto; }
-.compo-62e638b1 .intro { max-width: 48rem; margin-bottom: 2rem; }
-.compo-62e638b1 .intro h2 { font: 400 clamp(2.8rem,6.8vw,6.7rem)/1 var(--titre); margin: 0 0 1rem; text-wrap: balance; }
-.compo-62e638b1 .intro p { font-size: 1.08rem; line-height: 1.55; max-width: 46ch; margin: .5rem 0; }
-.compo-62e638b1 .fiches { border-bottom: 1px solid #17285942; }
-.compo-62e638b1 details { border-top: 1px solid #17285942; scroll-margin-top: 6rem; }
-.compo-62e638b1 details:target { background: #FFF5E2; outline: 2px solid #A81752; outline-offset: 5px; }
-.compo-62e638b1 summary { display: grid; grid-template-columns: minmax(0,1fr) 2.8rem; gap: .35rem 1rem; align-items: center; cursor: pointer; list-style: none; padding: 1.35rem .5rem; }
-.compo-62e638b1 summary::-webkit-details-marker { display: none; }
-.compo-62e638b1 summary>span:first-child { font: 400 clamp(1.7rem,4.2vw,3.9rem)/1.08 var(--titre); color: #172859; }
-.compo-62e638b1 .plat { grid-column: 1; font-size: 1rem; line-height: 1.5; color: #812044; }
-.compo-62e638b1 summary:after { content: '+'; grid-column: 2; grid-row: 1/3; display: grid; place-items: center; width: 2.8rem; aspect-ratio: 1; border: 1px solid currentColor; border-radius: 50%; font: 1.8rem/1 var(--corps); transition: transform .25s ease; }
-.compo-62e638b1 details[open] summary:after { transform: rotate(45deg); background: #A81752; color: #FFF5E2; border-color: #A81752; }
-.compo-62e638b1 summary:hover>span:first-child { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
-.compo-62e638b1 summary:focus-visible { outline: 3px solid #A81752; outline-offset: 4px; }
-.compo-62e638b1 .fiche { display: grid; gap: 1.4rem; align-items: center; padding: 0 .5rem 2.5rem; }
-.compo-62e638b1 .fiche figure { margin: 0; }
-.compo-62e638b1 .fiche img { display: block; width: 100%; aspect-ratio: 1.3; object-fit: cover; border-radius: 50% 50% .6rem .6rem / 54% 54% .6rem .6rem; }
-.compo-62e638b1 .fiche figure span { display: block; margin-top: .7rem; font-size: .82rem; }
-.compo-62e638b1 .fiche h3 { font: 400 clamp(1.7rem,3vw,2.8rem)/1.2 var(--titre); margin: 0 0 1rem; }
-.compo-62e638b1 .fiche h3 span { display: inline-block; font: 500 1.55rem/1.5 var(--corps); margin-inline: .35rem; color: #A81752; }
-.compo-62e638b1 .fiche p { max-width: 38ch; font-size: 1.07rem; line-height: 1.6; margin: .7rem 0; }
-.compo-62e638b1 .fiche a { display: inline-block; color: #82123E; padding: .85rem 0; font-weight: 700; text-underline-offset: .3em; }
-.compo-62e638b1 .fiche a:focus-visible { outline: 3px solid #A81752; outline-offset: 4px; }
-@media(min-width:52rem) { .compo-62e638b1 .intro { margin-left: 3%; }
-.compo-62e638b1 summary { grid-template-columns: 1.35fr 1fr 3rem; padding: 1.8rem 2%; }
-.compo-62e638b1 .plat { grid-column: 2; font-size: 1.2rem; }
-.compo-62e638b1 summary:after { grid-column: 3; grid-row: 1; }
-.compo-62e638b1 .fiche { grid-template-columns: 1.15fr .85fr; gap: 6%; padding: 1rem 4% 3rem 2%; }
-.compo-62e638b1 .fiche img { aspect-ratio: 1.4; } }
-@media(prefers-reduced-motion:no-preference) { .compo-62e638b1 details[open] .fiche { animation: compo-62e638b1-fiche .32s ease-out; }
-@keyframes compo-62e638b1-fiche { from { opacity: .4; transform: translateY(-.65rem); } to { opacity: 1; transform: none; } } }
-@media(prefers-reduced-motion:reduce) { .compo-62e638b1 summary:after { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-62e638b1, .compo-62e638b1 *, .compo-62e638b1 *::before, .compo-62e638b1 *::after { animation: none !important; transition: none !important; } }
+.compo-cc8df092 { padding: clamp(2.7rem,5vw,5.5rem) 5%; background: var(--fond); color: #172859; }
+.compo-cc8df092 .guide { max-width: 82rem; margin: auto; }
+.compo-cc8df092 .intro { max-width: 48rem; margin-bottom: 2rem; }
+.compo-cc8df092 .intro h2 { font: 400 clamp(2.8rem,6.8vw,6.7rem)/1 var(--titre); margin: 0 0 1rem; text-wrap: balance; }
+.compo-cc8df092 .intro p { font-size: 1.08rem; line-height: 1.55; max-width: 46ch; margin: .5rem 0; }
+.compo-cc8df092 .fiches { border-bottom: 1px solid #17285942; }
+.compo-cc8df092 details { border-top: 1px solid #17285942; scroll-margin-top: 6rem; }
+.compo-cc8df092 details:target { background: #FFF5E2; outline: 2px solid #A81752; outline-offset: 5px; }
+.compo-cc8df092 summary { display: grid; grid-template-columns: minmax(0,1fr) 2.8rem; gap: .35rem 1rem; align-items: center; cursor: pointer; list-style: none; padding: 1.35rem .5rem; }
+.compo-cc8df092 summary::-webkit-details-marker { display: none; }
+.compo-cc8df092 summary>span:first-child { font: 400 clamp(1.7rem,4.2vw,3.9rem)/1.08 var(--titre); color: #172859; }
+.compo-cc8df092 .plat { grid-column: 1; font-size: 1rem; line-height: 1.5; color: #812044; }
+.compo-cc8df092 summary:after { content: '+'; grid-column: 2; grid-row: 1/3; display: grid; place-items: center; width: 2.8rem; aspect-ratio: 1; border: 1px solid currentColor; border-radius: 50%; font: 1.8rem/1 var(--corps); transition: transform .25s ease; }
+.compo-cc8df092 details[open] summary:after { transform: rotate(45deg); background: #A81752; color: #FFF5E2; border-color: #A81752; }
+.compo-cc8df092 summary:hover>span:first-child { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.compo-cc8df092 summary:focus-visible { outline: 3px solid #A81752; outline-offset: 4px; }
+.compo-cc8df092 .fiche { display: grid; gap: 1.4rem; align-items: center; padding: 0 .5rem 2.5rem; }
+.compo-cc8df092 .fiche figure { margin: 0; }
+.compo-cc8df092 .fiche img { display: block; width: 100%; aspect-ratio: 1.3; object-fit: cover; border-radius: 50% 50% .6rem .6rem / 54% 54% .6rem .6rem; }
+.compo-cc8df092 .fiche figure span { display: block; margin-top: .7rem; font-size: .82rem; }
+.compo-cc8df092 .fiche h3 { font: 400 clamp(1.7rem,3vw,2.8rem)/1.2 var(--titre); margin: 0 0 1rem; color: #172859; }
+.compo-cc8df092 .fiche h3 span[lang='ar'] { display: block; font-family: var(--corps); font-weight: 600; font-size: clamp(24px,2.3vw,36px); line-height: 1.65; letter-spacing: normal; color: #172859; margin: .15rem 0 0; text-align: left; unicode-bidi: isolate; }
+.compo-cc8df092 .fiche p { max-width: 38ch; font-size: 1.07rem; line-height: 1.6; margin: .7rem 0; }
+.compo-cc8df092 .fiche a { display: inline-block; color: #82123E; padding: .85rem 0; font-weight: 700; text-underline-offset: .3em; }
+.compo-cc8df092 .fiche a:focus-visible { outline: 3px solid #A81752; outline-offset: 4px; }
+@media(min-width:52rem) { .compo-cc8df092 .intro { margin-left: 3%; }
+.compo-cc8df092 summary { grid-template-columns: 1.35fr 1fr 3rem; padding: 1.8rem 2%; }
+.compo-cc8df092 .plat { grid-column: 2; font-size: 1.2rem; }
+.compo-cc8df092 summary:after { grid-column: 3; grid-row: 1; }
+.compo-cc8df092 .fiche { grid-template-columns: 1.15fr .85fr; gap: 6%; padding: 1rem 4% 3rem 2%; }
+.compo-cc8df092 .fiche img { aspect-ratio: 1.4; } }
+@media(prefers-reduced-motion:no-preference) { .compo-cc8df092 details[open] .fiche { animation: compo-cc8df092-fiche .32s ease-out; }
+@keyframes compo-cc8df092-fiche { from { opacity: .4; transform: translateY(-.65rem); } to { opacity: 1; transform: none; } } }
+@media(prefers-reduced-motion:reduce) { .compo-cc8df092 summary:after { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-cc8df092, .compo-cc8df092 *, .compo-cc8df092 *::before, .compo-cc8df092 *::after { animation: none !important; transition: none !important; } }
+.compo-ce4f3b9c { background: #A81752; color: #FFF5E2; padding: clamp(2.5rem,5vw,5rem) 5%; overflow: hidden; }
+.compo-ce4f3b9c .carnet { max-width: 75rem; margin: auto; background: #FFF5E2; color: #172859; box-shadow: 0 .85rem 0 -.4rem #F8CAD9; border-radius: .65rem; overflow: hidden; }
+.compo-ce4f3b9c .couverture { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1rem; padding: clamp(1.35rem,4vw,3.6rem); background: linear-gradient(90deg,transparent 49.6%,rgba(32,41,71,.06) 50%,transparent 52%); }
+.compo-ce4f3b9c .couverture svg { width: 4rem; color: #A81752; flex-shrink: 0; transition: transform .5s ease; }
+.compo-ce4f3b9c .carnet:has(details[open]) .couverture svg { transform: rotate(45deg); }
+.compo-ce4f3b9c .couverture h2 { font: 400 clamp(2.2rem,5.2vw,5.1rem)/1.04 var(--titre); letter-spacing: -.035em; color: #172859; text-wrap: balance; margin: 0; }
+.compo-ce4f3b9c .couverture p { font: 500 clamp(1rem,1.3vw,1.16rem)/1.55 var(--corps); max-width: 55ch; color: #172859; margin: 1rem 0 0; }
+.compo-ce4f3b9c .volets { padding: 0 clamp(1.15rem,4vw,3.6rem) clamp(1.5rem,4vw,3.6rem); }
+.compo-ce4f3b9c details { border-top: 2px dashed #A81752; perspective: 1000px; }
+.compo-ce4f3b9c details:last-child { border-bottom: 2px dashed #A81752; }
+.compo-ce4f3b9c summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.3rem .35rem; cursor: pointer; list-style: none; color: #172859; font: 400 clamp(1.4rem,2.7vw,2.65rem)/1.16 var(--titre); }
+.compo-ce4f3b9c summary::-webkit-details-marker { display: none; }
+.compo-ce4f3b9c summary svg { width: 2.15rem; flex-shrink: 0; color: #A81752; transition: transform .35s ease; }
+.compo-ce4f3b9c details[open] summary svg { transform: rotate(180deg); }
+.compo-ce4f3b9c summary:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
+.compo-ce4f3b9c summary:focus-visible { outline: 3px solid #A81752; outline-offset: -4px; }
+.compo-ce4f3b9c .feuillet { background: #F8CAD9; color: #172859; padding: clamp(1.2rem,2.5vw,2.25rem); transform-origin: top; margin: 0 0 1rem; border-radius: 0 0 .45rem .45rem; }
+.compo-ce4f3b9c .feuillet p { font: 500 clamp(1.05rem,1.6vw,1.4rem)/1.55 var(--corps); color: #172859; max-width: 54ch; margin: 0; }
+@media(min-width:52rem) { .compo-ce4f3b9c .couverture { flex-direction: row; align-items: center; gap: 3rem; }
+.compo-ce4f3b9c .couverture svg { width: 6rem; }
+.compo-ce4f3b9c .volets { margin-left: 9rem; } }
+@media(prefers-reduced-motion:no-preference) { .compo-ce4f3b9c details[open] .feuillet { animation: compo-ce4f3b9c-deplier .45s ease-out; }
+@keyframes compo-ce4f3b9c-deplier { from { transform: perspective(900px) rotateX(-50deg); opacity: .4; } to { transform: none; opacity: 1; } } }
+@media(prefers-reduced-motion:reduce) { .compo-ce4f3b9c summary svg, .compo-ce4f3b9c .couverture svg { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .compo-ce4f3b9c, .compo-ce4f3b9c *, .compo-ce4f3b9c *::before, .compo-ce4f3b9c *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -86,12 +87,12 @@
 <main>
 <section class="page-head"><div class="wrap"><h1>La carte de My House</h1><p class="lede">Les plats et les prix du restaurant restent à confirmer. Ce guide illustré présente des spécialités libanaises.</p></div></section>
 
-<section class="compo compo-fea48d83" id="carte">
-<div class="pliant"><details><summary><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" stroke-width="1"></circle><path d="M50 15Q58 36 50 43Q42 36 50 15M85 50Q64 58 57 50Q64 42 85 50M50 85Q42 64 50 57Q58 64 50 85M15 50Q36 42 43 50Q36 58 15 50" fill="currentColor"></path><circle cx="50" cy="50" r="5" fill="currentColor"></circle></svg><span>Comment on dit « bon appétit » ?</span><span class="ouvrir">Déplier le petit lexique</span><span class="fermer">Replier le lexique</span></summary><div class="feuillet"><div><h2><span lang="ar">صحتين</span> Sahtén !</h2><p>C’est ce qu’on souhaite à quelqu’un qui va manger. Littéralement, « deux santés ».</p></div><div><h2><span lang="ar">عَ قلبك</span> Aa albak !</h2><p>Et voilà une réponse à « Sahtén » quand vous vous adressez à un homme : « Sur ton cœur ! »</p></div><div><h2><span lang="ar">شكراً</span> Choukran !</h2><p>Un simple « merci » convient aussi.</p></div></div></details></div>
+<section class="compo compo-cc8df092" id="guide">
+<div class="guide"><div class="intro"><h2>Quel goût ça a ?</h2><p>Touchez un plat pour le voir de près et découvrir ce qui lui donne son goût.</p></div><div class="fiches"><details id="houmous" open=""><summary><span>Le houmous</span><span class="plat">Crémeux et citronné</span></summary><div class="fiche"><figure><img src="images/bolhoumous.svg" alt="Bol de houmous avec un filet d’huile d’olive sur la crème de pois chiches" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Houmous <span lang="ar">حمص</span></h3><p>Les pois chiches écrasés donnent une crème épaisse. Le tahini apporte le goût du sésame.</p><p>Pour en attraper jusqu’à la dernière trace, pliez un morceau de pain en petite cuillère.</p><a href="index.html#atelier">Essayer le pliage du pain</a></div></div></details><details id="falafels"><summary><span>Les falafels</span><span class="plat">Croustillants et tendres</span></summary><div class="fiche"><figure><img src="images/falafelsdores.svg" alt="Boulettes de falafel dorées" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Falafels <span lang="ar">فلافل</span></h3><p>Ouvrez une boulette en deux. Sous la croûte dorée, les herbes colorent souvent le cœur en vert.</p><p>Selon les recettes, on prépare les falafels avec des pois chiches, des fèves ou les deux.</p><a href="index.html#sesame">Découvrir le tahini</a></div></div></details><details id="taboule"><summary><span>Le taboulé</span><span class="plat">Frais et acidulé</span></summary><div class="fiche"><figure><img src="images/taboule.svg" alt="Taboulé libanais au persil et à la tomate" width="1280" height="731" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Taboulé <span lang="ar">تبولة</span></h3><p>Dans le taboulé libanais, le persil prend bien plus de place que le boulgour.</p><p>La tomate apporte du jus, la menthe de la fraîcheur et le citron une pointe d’acidité.</p><a href="index.html#bouchee">Voir l’astuce pour le persil</a></div></div></details><details id="pain"><summary><span>Le pain libanais</span><span class="plat">Souple et léger</span></summary><div class="fiche"><figure><img src="images/pain.svg" alt="Pains ronds gonflés et dorés, parsemés de graines" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Pain libanais <span lang="ar">خبز لبناني</span></h3><p>À la cuisson, la vapeur écarte les deux faces du pain. Une poche se forme au milieu.</p><p>On peut l’ouvrir pour le garnir ou le déchirer pour attraper une bouchée.</p><a href="index.html#partage">Rompre le pain</a></div></div></details></div></div>
 </section>
 
-<section class="compo compo-62e638b1" id="guide">
-<div class="guide"><div class="intro"><h2>Quel goût ça a ?</h2><p>Touchez un plat pour le voir de près et découvrir ce qui lui donne son goût.</p></div><div class="fiches"><details id="houmous" open=""><summary><span>Le houmous</span><span class="plat">Crémeux et citronné</span></summary><div class="fiche"><figure><img src="images/houmous.svg" alt="Houmous accompagné d’huile d’olive" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Houmous <span lang="ar">حمص</span></h3><p>Les pois chiches écrasés donnent une crème épaisse. Le tahini apporte le goût du sésame.</p><p>Pour en attraper jusqu’à la dernière trace, pliez un morceau de pain en petite cuillère.</p><a href="index.html#atelier">Essayer le pliage du pain</a></div></div></details><details id="falafels"><summary><span>Les falafels</span><span class="plat">Croustillants et tendres</span></summary><div class="fiche"><figure><img src="images/falafel.svg" alt="Falafels dorés, avec une boulette ouverte en deux" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Falafels <span lang="ar">فلافل</span></h3><p>Ouvrez une boulette en deux. Sous la croûte dorée, les herbes colorent souvent le cœur en vert.</p><p>Selon les recettes, on prépare les falafels avec des pois chiches, des fèves ou les deux.</p><a href="index.html#sesame">Découvrir le tahini</a></div></div></details><details id="taboule"><summary><span>Le taboulé</span><span class="plat">Frais et acidulé</span></summary><div class="fiche"><figure><img src="images/taboule.svg" alt="Taboulé libanais au persil et à la tomate" width="1280" height="731" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Taboulé <span lang="ar">تبولة</span></h3><p>Dans le taboulé libanais, le persil prend bien plus de place que le boulgour.</p><p>La tomate apporte du jus, la menthe de la fraîcheur et le citron une pointe d’acidité.</p><a href="index.html#bouchee">Voir l’astuce pour le persil</a></div></div></details><details id="pain"><summary><span>Le pain libanais</span><span class="plat">Souple et léger</span></summary><div class="fiche"><figure><img src="images/pain.svg" alt="Pains ronds gonflés et dorés, parsemés de graines" width="1280" height="853" loading="lazy"><span>Photo d’illustration</span></figure><div><h3>Pain libanais <span lang="ar">خبز لبناني</span></h3><p>À la cuisson, la vapeur écarte les deux faces du pain. Une poche se forme au milieu.</p><p>On peut l’ouvrir pour le garnir ou le déchirer pour attraper une bouchée.</p><a href="index.html#partage">Rompre le pain</a></div></div></details></div></div>
+<section class="compo compo-ce4f3b9c" id="carte">
+<div class="carnet"><div class="couverture"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" stroke-width="1"></circle><path d="M50 15Q58 36 50 43Q42 36 50 15M85 50Q64 58 57 50Q64 42 85 50M50 85Q42 64 50 57Q58 64 50 85M15 50Q36 42 43 50Q36 58 15 50" fill="currentColor"></path><circle cx="50" cy="50" r="5" fill="currentColor"></circle></svg><div><h2>Avec quoi je le mange ?</h2><p>Dépliez les volets pour découvrir trois idées de bouchées. Ces associations ne font pas partie d’une carte confirmée.</p></div></div><div class="volets"><details><summary><span>Pain et houmous</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 11L16 21L26 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="feuillet"><p>Le pain souple se replie autour du houmous épais et velouté.</p></div></details><details><summary><span>Falafel et tahini</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 11L16 21L26 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="feuillet"><p>Une touche de tahini onctueux adoucit la croûte croustillante du falafel.</p></div></details><details><summary><span>Taboulé et pain</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 11L16 21L26 11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="feuillet"><p>Le persil garde son croquant tandis que le pain tendre absorbe le jus de la tomate et du citron.</p></div></details></div></div>
 </section>
 
 <section class="cta"><div class="wrap"><h2>On se retrouve à Gentilly ?</h2><a class="btn" href="venir.html">Voir les infos pratiques</a></div></section>
