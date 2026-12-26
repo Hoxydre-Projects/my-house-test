@@ -83,61 +83,65 @@
 .compo-45bc7eba .ticket svg { width: 10%; max-width: 125px; flex-shrink: 0; }
 .compo-45bc7eba .ticket a { margin-left: auto; } }
 @media (prefers-reduced-motion: reduce) { .compo-45bc7eba, .compo-45bc7eba *, .compo-45bc7eba *::before, .compo-45bc7eba *::after { animation: none !important; transition: none !important; } }
-.compo-fc236a96 { background: #F8CAD9; color: #172859; overflow: hidden; padding: clamp(48px,7vw,115px) 18px; }
-.compo-fc236a96 .partage { max-width: 1450px; margin: auto; text-align: center; }
-.compo-fc236a96 .partage h2 { font: 400 clamp(3rem,9.2vw,9.5rem)/.98 var(--titre); letter-spacing: -.05em; color: #172859; margin: 0 auto 24px; max-width: 15ch; }
-.compo-fc236a96 .partage p { font: 500 clamp(1.04rem,1.6vw,1.32rem)/1.55 var(--corps); max-width: 48ch; margin: 0 auto 30px; color: #172859; }
-.compo-fc236a96 .four { position: relative; width: min(100%,1060px); margin: 0 auto; aspect-ratio: 1.36; }
-.compo-fc236a96 .galette { position: absolute; inset: 0; cursor: pointer; display: block; }
-.compo-fc236a96 .galette input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
-.compo-fc236a96 .moitie { position: absolute; inset: 0 0 28px; display: block; transition: transform .72s cubic-bezier(.2,.75,.18,1); }
-.compo-fc236a96 .moitie img { width: 100%; height: 100%; object-fit: cover; border-radius: 49% 51% 47% 53%/55% 50% 50% 45%; display: block; }
-.compo-fc236a96 .gauche { clip-path: polygon(0 0,51% 0,48% 14%,53% 23%,49% 36%,52% 48%,47% 60%,51% 70%,48% 83%,52% 100%,0 100%); }
-.compo-fc236a96 .droite { clip-path: polygon(50.8% 0,100% 0,100% 100%,51.8% 100%,47.8% 83%,50.8% 70%,46.8% 60%,51.8% 48%,48.8% 36%,52.8% 23%,47.8% 14%); }
-.compo-fc236a96 .geste { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%) rotate(-3deg); display: inline-flex; align-items: center; justify-content: center; background: #172859; color: #FFF5E2; border-radius: 100px; min-height: 50px; padding: 12px 22px; font: 700 1rem/1.25 var(--corps); white-space: nowrap; transition: transform .2s; }
-.compo-fc236a96 .galette:hover .geste { transform: translateX(-50%) rotate(0); }
-.compo-fc236a96 .galette input:focus-visible~.geste, .compo-fc236a96 .dedans a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
-.compo-fc236a96 .ouvert { display: none; }
-.compo-fc236a96 .galette:has(input:checked) .gauche { transform: translateX(-32%) rotate(-11deg); }
-.compo-fc236a96 .galette:has(input:checked) .droite { transform: translateX(32%) rotate(11deg); }
-.compo-fc236a96 .galette:has(input:checked) .ferme { display: none; }
-.compo-fc236a96 .galette:has(input:checked) .ouvert { display: inline; }
-.compo-fc236a96 .dedans { position: absolute; top: 44%; left: 50%; transform: translate(-50%,-50%); visibility: hidden; opacity: 0; transition: opacity .3s; }
-.compo-fc236a96 .four:has(input:checked) .dedans { visibility: visible; opacity: 1; transition-delay: .28s; }
-.compo-fc236a96 .dedans .btn { background: #A81752; color: #FFF5E2; min-height: 50px; white-space: nowrap; padding: 12px 20px; }
-.compo-fc236a96 .source { display: block; font: 500 .78rem/1.4 var(--corps); margin-top: 24px; color: #50354F; }
-@media(min-width:52rem) { .compo-fc236a96 .four { aspect-ratio: 2.05; }
-.compo-fc236a96 .galette:has(input:checked) .gauche { transform: translateX(-21%) rotate(-9deg); }
-.compo-fc236a96 .galette:has(input:checked) .droite { transform: translateX(21%) rotate(9deg); }
-.compo-fc236a96 .geste { font-size: 1.2rem; padding: 17px 30px; } }
-@media(prefers-reduced-motion:reduce) { .compo-fc236a96 .moitie, .compo-fc236a96 .geste, .compo-fc236a96 .dedans { transition: none!important; } }
-@media (prefers-reduced-motion: reduce) { .compo-fc236a96, .compo-fc236a96 *, .compo-fc236a96 *::before, .compo-fc236a96 *::after { animation: none !important; transition: none !important; } }
-.compo-2af808b7 { background: #213E83; color: #FFF5E2; padding: clamp(48px,7vw,112px) clamp(20px,6vw,104px); overflow: hidden; }
-.compo-2af808b7 .atelier { max-width: 1300px; margin: auto; display: grid; gap: 28px; align-items: center; }
-.compo-2af808b7 .consigne h2 { font: 400 clamp(3.1rem,7.8vw,8rem)/.99 var(--titre); letter-spacing: -.05em; color: #FFF5E2; margin: 0 0 22px; max-width: 11ch; }
-.compo-2af808b7 .consigne p, .compo-2af808b7 .conseil p { font: 500 clamp(1.03rem,1.5vw,1.28rem)/1.55 var(--corps); color: #FFF5E2; margin: 0; max-width: 39ch; }
-.compo-2af808b7 .gestes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
-.compo-2af808b7 .gestes label { position: relative; cursor: pointer; }
-.compo-2af808b7 .gestes input { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; }
-.compo-2af808b7 .gestes span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 14px; border: 2px solid #F8CAD9; border-radius: 99px; font: 700 clamp(.85rem,1.2vw,1.05rem)/1.2 var(--corps); color: #FFF5E2; transition: transform .2s; }
-.compo-2af808b7 .gestes label:hover span { transform: translateY(-3px); }
-.compo-2af808b7 .gestes input:checked+span { background: #F8CAD9; color: #172859; transform: rotate(-3deg); }
-.compo-2af808b7 .gestes input:focus-visible+span { outline: 3px solid #FFF5E2; outline-offset: 4px; }
-.compo-2af808b7 .demonstration { max-width: 540px; margin: auto; width: 100%; }
-.compo-2af808b7 .demonstration svg { width: 100%; height: auto; display: block; filter: drop-shadow(5px 12px 0 #172859); }
-.compo-2af808b7 .pain, .compo-2af808b7 .pli, .compo-2af808b7 .creux, .compo-2af808b7 .plat, .compo-2af808b7 .cuilleree { transition: transform .55s ease,opacity .32s ease; transform-origin: 180px 135px; }
-.compo-2af808b7 .plat, .compo-2af808b7 .pli, .compo-2af808b7 .creux, .compo-2af808b7 .cuilleree { opacity: 0; }
-.compo-2af808b7 .atelier:has(input[value='plier']:checked) .pli, .compo-2af808b7 .atelier:has(input[value='plier']:checked) .creux, .compo-2af808b7 .atelier:has(input[value='cueillir']:checked) .pli, .compo-2af808b7 .atelier:has(input[value='cueillir']:checked) .plat, .compo-2af808b7 .atelier:has(input[value='cueillir']:checked) .cuilleree { opacity: 1; }
-.compo-2af808b7 .atelier:has(input[value='plier']:checked) .pain { transform: rotate(-18deg) scale(.91); }
-.compo-2af808b7 .atelier:has(input[value='cueillir']:checked) .pain { transform: translate(18px,-14px) rotate(14deg) scale(.82); }
-.compo-2af808b7 .conseil { margin: 24px auto 0; min-height: 6.4em; max-width: 39ch; }
-.compo-2af808b7 .conseil p { display: none; }
-.compo-2af808b7 .atelier:has(input[value='prendre']:checked) .prendre, .compo-2af808b7 .atelier:has(input[value='plier']:checked) .plier, .compo-2af808b7 .atelier:has(input[value='cueillir']:checked) .cueillir { display: block; }
-@media(min-width:52rem) { .compo-2af808b7 .atelier { grid-template-columns: 1fr .95fr; gap: 7%; }
-.compo-2af808b7 .gestes span { padding: 12px 20px; }
-.compo-2af808b7 .conseil { text-align: center; } }
-@media(prefers-reduced-motion:reduce) { .compo-2af808b7 .pain, .compo-2af808b7 .pli, .compo-2af808b7 .creux, .compo-2af808b7 .plat, .compo-2af808b7 .cuilleree, .compo-2af808b7 .gestes span { transition: none; } }
-@media (prefers-reduced-motion: reduce) { .compo-2af808b7, .compo-2af808b7 *, .compo-2af808b7 *::before, .compo-2af808b7 *::after { animation: none !important; transition: none !important; } }
+.compo-e74f2ad5 { background: #F8CAD9; color: #172859; overflow: hidden; padding: clamp(48px,7vw,115px) 18px; }
+.compo-e74f2ad5 .partage { max-width: 1450px; margin: auto; text-align: center; }
+.compo-e74f2ad5 .partage h2 { font: 400 clamp(3rem,9.2vw,9.5rem)/.98 var(--titre); letter-spacing: -.05em; color: #172859; margin: 0 auto 24px; max-width: 15ch; }
+.compo-e74f2ad5 .partage p { font: 500 clamp(1.04rem,1.6vw,1.32rem)/1.55 var(--corps); max-width: 48ch; margin: 0 auto 30px; color: #172859; }
+.compo-e74f2ad5 .four { position: relative; width: min(100%,1060px); margin: 0 auto; aspect-ratio: 1.36; isolation: isolate; }
+.compo-e74f2ad5 .galette { position: absolute; inset: 0; cursor: pointer; display: block; z-index: 1; }
+.compo-e74f2ad5 .galette input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.compo-e74f2ad5 .moitie { position: absolute; inset: 0 0 28px; display: block; transition: transform .72s cubic-bezier(.2,.75,.18,1); }
+.compo-e74f2ad5 .moitie img { width: 100%; height: 100%; object-fit: cover; border-radius: 49% 51% 47% 53%/55% 50% 50% 45%; display: block; }
+.compo-e74f2ad5 .gauche { clip-path: polygon(0 0,51% 0,48% 14%,53% 23%,49% 36%,52% 48%,47% 60%,51% 70%,48% 83%,52% 100%,0 100%); }
+.compo-e74f2ad5 .droite { clip-path: polygon(50.8% 0,100% 0,100% 100%,51.8% 100%,47.8% 83%,50.8% 70%,46.8% 60%,51.8% 48%,48.8% 36%,52.8% 23%,47.8% 14%); }
+.compo-e74f2ad5 .geste { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%) rotate(-3deg); display: inline-flex; align-items: center; justify-content: center; background: #172859; color: #FFF5E2; border-radius: 100px; min-height: 50px; padding: 12px 22px; font: 700 1rem/1.25 var(--corps); white-space: nowrap; transition: transform .2s; }
+.compo-e74f2ad5 .galette:hover .geste { transform: translateX(-50%) rotate(0); }
+.compo-e74f2ad5 .galette input:focus-visible~.geste, .compo-e74f2ad5 .dedans a:focus-visible { outline: 3px solid #A81752; outline-offset: 5px; }
+.compo-e74f2ad5 .ouvert { display: none; }
+.compo-e74f2ad5 .galette:has(input:checked) .gauche { transform: translateX(-32%) rotate(-11deg); }
+.compo-e74f2ad5 .galette:has(input:checked) .droite { transform: translateX(32%) rotate(11deg); }
+.compo-e74f2ad5 .galette:has(input:checked) .ferme { display: none; }
+.compo-e74f2ad5 .galette:has(input:checked) .ouvert { display: inline; }
+.compo-e74f2ad5 .dedans { position: absolute; top: 44%; left: 50%; transform: translate(-50%,-50%); opacity: 1; z-index: 0; }
+.compo-e74f2ad5 .four:has(input:checked) .dedans, .compo-e74f2ad5 .dedans:focus-within { z-index: 2; }
+.compo-e74f2ad5 .four:has(input:checked) .dedans { animation: compo-e74f2ad5-decouvrir .3s ease-out .28s backwards; }
+@keyframes compo-e74f2ad5-decouvrir { from { opacity: 0; } to { opacity: 1; } }
+.compo-e74f2ad5 .dedans .btn { background: #A81752; color: #FFF5E2; min-height: 50px; white-space: nowrap; padding: 12px 20px; }
+.compo-e74f2ad5 .source { display: block; font: 500 .78rem/1.4 var(--corps); margin-top: 24px; color: #50354F; }
+@media(min-width:52rem) { .compo-e74f2ad5 .four { aspect-ratio: 2.05; }
+.compo-e74f2ad5 .galette:has(input:checked) .gauche { transform: translateX(-21%) rotate(-9deg); }
+.compo-e74f2ad5 .galette:has(input:checked) .droite { transform: translateX(21%) rotate(9deg); }
+.compo-e74f2ad5 .geste { font-size: 1.2rem; padding: 17px 30px; } }
+@media(prefers-reduced-motion:reduce) { .compo-e74f2ad5 .moitie, .compo-e74f2ad5 .geste, .compo-e74f2ad5 .dedans { transition: none!important; animation: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-e74f2ad5, .compo-e74f2ad5 *, .compo-e74f2ad5 *::before, .compo-e74f2ad5 *::after { animation: none !important; transition: none !important; } }
+.compo-a9f4e4e5 { background: #213E83; color: #FFF5E2; padding: clamp(48px,7vw,112px) clamp(20px,6vw,104px); overflow: hidden; }
+.compo-a9f4e4e5 .atelier { max-width: 1300px; margin: auto; display: grid; gap: 28px; align-items: center; }
+.compo-a9f4e4e5 .consigne h2 { font: 400 clamp(3.1rem,7.8vw,8rem)/.99 var(--titre); letter-spacing: -.05em; color: #FFF5E2; margin: 0 0 22px; max-width: 11ch; }
+.compo-a9f4e4e5 .consigne p, .compo-a9f4e4e5 .conseil p { font: 500 clamp(1.03rem,1.5vw,1.28rem)/1.55 var(--corps); color: #FFF5E2; margin: 0; max-width: 39ch; }
+.compo-a9f4e4e5 .gestes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.compo-a9f4e4e5 .gestes label { position: relative; cursor: pointer; }
+.compo-a9f4e4e5 .gestes input { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; }
+.compo-a9f4e4e5 .gestes span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 14px; border: 2px solid #F8CAD9; border-radius: 99px; font: 700 clamp(.85rem,1.2vw,1.05rem)/1.2 var(--corps); color: #FFF5E2; transition: transform .2s; }
+.compo-a9f4e4e5 .gestes label:hover span { transform: translateY(-3px); }
+.compo-a9f4e4e5 .gestes input:checked+span { background: #F8CAD9; color: #172859; transform: rotate(-3deg); }
+.compo-a9f4e4e5 .gestes input:focus-visible+span { outline: 3px solid #FFF5E2; outline-offset: 4px; }
+.compo-a9f4e4e5 .demonstration { max-width: 540px; margin: auto; width: 100%; }
+.compo-a9f4e4e5 .demonstration svg { width: 100%; height: auto; display: block; filter: drop-shadow(5px 12px 0 #172859); }
+.compo-a9f4e4e5 .pain, .compo-a9f4e4e5 .pli, .compo-a9f4e4e5 .creux, .compo-a9f4e4e5 .plat, .compo-a9f4e4e5 .cuilleree { transition: transform .55s ease; transform-origin: 180px 135px; }
+.compo-a9f4e4e5 .plat, .compo-a9f4e4e5 .pli, .compo-a9f4e4e5 .creux, .compo-a9f4e4e5 .cuilleree { opacity: 1; }
+.compo-a9f4e4e5 .atelier:has(input[value='prendre']:checked) :is(.plat,.pli,.creux,.cuilleree), .compo-a9f4e4e5 .atelier:has(input[value='plier']:checked) :is(.plat,.cuilleree), .compo-a9f4e4e5 .atelier:has(input[value='cueillir']:checked) .creux { display: none; }
+.compo-a9f4e4e5 .atelier:has(input[value='plier']:checked) :is(.pli,.creux), .compo-a9f4e4e5 .atelier:has(input[value='cueillir']:checked) :is(.plat,.cuilleree) { animation: compo-a9f4e4e5-former .32s ease-out; }
+@keyframes compo-a9f4e4e5-former { from { opacity: 0; } to { opacity: 1; } }
+.compo-a9f4e4e5 .atelier:has(input[value='plier']:checked) .pain { transform: rotate(-18deg) scale(.91); }
+.compo-a9f4e4e5 .atelier:has(input[value='cueillir']:checked) .pain { transform: translate(18px,-14px) rotate(14deg) scale(.82); }
+.compo-a9f4e4e5 .conseil { margin: 24px auto 0; min-height: 6.4em; max-width: 39ch; }
+.compo-a9f4e4e5 .conseil p { display: none; }
+.compo-a9f4e4e5 .atelier:has(input[value='prendre']:checked) .prendre, .compo-a9f4e4e5 .atelier:has(input[value='plier']:checked) .plier, .compo-a9f4e4e5 .atelier:has(input[value='cueillir']:checked) .cueillir { display: block; }
+@media(min-width:52rem) { .compo-a9f4e4e5 .atelier { grid-template-columns: 1fr .95fr; gap: 7%; }
+.compo-a9f4e4e5 .gestes span { padding: 12px 20px; }
+.compo-a9f4e4e5 .conseil { text-align: center; } }
+@media(prefers-reduced-motion:reduce) { .compo-a9f4e4e5 .pain, .compo-a9f4e4e5 .pli, .compo-a9f4e4e5 .creux, .compo-a9f4e4e5 .plat, .compo-a9f4e4e5 .cuilleree, .compo-a9f4e4e5 .gestes span { transition: none; animation: none!important; } }
+@media (prefers-reduced-motion: reduce) { .compo-a9f4e4e5, .compo-a9f4e4e5 *, .compo-a9f4e4e5 *::before, .compo-a9f4e4e5 *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -164,7 +168,7 @@
 <div class="ticket"><svg viewBox="0 0 118 88" aria-hidden="true"><path d="M10 39Q59 4 108 39L98 65Q60 89 20 65Z" fill="#F8CAD9" stroke="#172859" stroke-width="3"></path><ellipse cx="59" cy="39" rx="49" ry="18" fill="#FFF5E2" stroke="#172859" stroke-width="3"></ellipse><path d="M23 39Q38 23 58 34T95 36M29 43Q60 57 87 42" fill="none" stroke="#A81752" stroke-width="3" stroke-linecap="round"></path><path d="M50 29Q36 18 46 9M64 25Q76 16 67 5" fill="none" stroke="#172859" stroke-width="3" stroke-linecap="round"></path></svg><div><span>My House · Gentilly</span><h2>On se retrouve où ?</h2></div><a class="btn" href="venir.html">Venir chez My House</a></div>
 </section>
 
-<section class="compo compo-fc236a96" id="partage">
+<section class="compo compo-e74f2ad5" id="partage">
 <div class="partage"><h2>Le pain, on le partage !</h2><p>Au Liban, les petits plats du mezzé se posent au milieu de la table. Le pain passe de main en main.</p><div class="four"><label class="galette"><input type="checkbox" aria-label="Rompre le pain pour découvrir la carte"><span class="moitie gauche"><img src="images/pain.svg" alt="Pains ronds gonflés, dorés et parsemés de graines" width="1280" height="853" loading="lazy"></span><span class="moitie droite" aria-hidden="true"><img src="images/pain.svg" alt="Pain" width="1280" height="853" loading="lazy"></span><span class="geste"><span class="ferme">Rompre le pain</span><span class="ouvert">Rapprocher les morceaux</span></span></label><div class="dedans"><a class="btn" href="carte.html">Voir la carte</a></div></div><span class="source">Photo d’illustration</span></div>
 </section>
 
@@ -172,7 +176,7 @@
 <div class="split"><figure><img src="images/sesame.svg" alt="Sesame" width="1280" height="719" loading="lazy"></figure><div><h2>Du sésame dans le houmous ?</h2><p>Regardez ces petites graines dorées. Une fois broyées, elles donnent une pâte onctueuse appelée <strong>tahini</strong>.</p><p>C’est elle qui apporte au houmous ce petit goût de noisette. Le citron vient équilibrer la richesse du sésame.</p><p>Photo d’illustration.</p></div></div>
 </div></section>
 
-<section class="compo compo-2af808b7" id="atelier">
+<section class="compo compo-a9f4e4e5" id="atelier">
 <div class="atelier"><div class="consigne"><h2>Une cuillère en pain</h2><p>Un morceau de pain libanais souple, le pouce et l’index. Vous avez tout ce qu’il faut.</p><div class="gestes" role="radiogroup" aria-label="Les gestes pour former une bouchée"><label><input type="radio" name="pliage" checked=""><span>Déchirer</span></label><label><input type="radio" name="pliage"><span>Plier</span></label><label><input type="radio" name="pliage"><span>Ramasser</span></label></div></div><div class="demonstration"><svg viewBox="0 0 360 300" aria-hidden="true"><ellipse cx="180" cy="153" rx="154" ry="138" fill="#FFF5E2"></ellipse><ellipse cx="180" cy="153" rx="141" ry="125" fill="none" stroke="#213E83" stroke-width="3"></ellipse><ellipse cx="180" cy="153" rx="131" ry="115" fill="none" stroke="#213E83" stroke-width="7" stroke-dasharray="3 12"></ellipse><g class="plat"><path d="M89 179Q106 121 170 123C250 115 293 179 249 213Q197 249 134 222Q79 213 89 179Z" fill="#DDA755"></path><path d="M116 176Q145 140 201 155T221 204Q186 224 148 201" fill="none" stroke="#FFF1CC" stroke-width="11" stroke-linecap="round"></path><path d="M134 184Q165 164 193 183" fill="none" stroke="#AF651E" stroke-width="5" stroke-linecap="round"></path></g><g class="pain"><path d="M91 110Q122 63 191 64L213 77L226 74L245 92L237 109L248 122L231 137L224 157L204 162L195 181L170 174L153 186Q103 165 91 110Z" fill="#E6AD60" stroke="#784220" stroke-width="3" stroke-linejoin="round"></path><path d="M104 112Q148 109 176 132Q206 147 224 151L203 164L194 179L172 172L154 183Q118 170 104 112Z" fill="#FFDA93"></path><g fill="#A75D29"><ellipse cx="137" cy="94" rx="8" ry="4"></ellipse><ellipse cx="168" cy="111" rx="5" ry="3"></ellipse><ellipse cx="201" cy="94" rx="9" ry="4"></ellipse><ellipse cx="151" cy="150" rx="6" ry="3"></ellipse></g><path class="pli" d="M109 112Q149 107 181 134T232 139Q213 196 157 185Q120 173 109 112Z" fill="#F6C67D" stroke="#784220" stroke-width="3"></path><path class="creux" d="M124 119Q165 112 205 143Q164 169 124 119Z" fill="#A75D29"></path><path class="cuilleree" d="M131 125Q145 98 177 112Q206 115 210 141Q165 164 131 125Z" fill="#FFE9B9" stroke="#B97732" stroke-width="2"></path></g></svg><div class="conseil" aria-live="polite"><p class="prendre">Détachez un morceau assez large pour couvrir le bout de deux doigts.</p><p class="plier">Pincez un bord entre le pouce et l’index. Gardez le milieu creux, comme une petite cuillère.</p><p class="cueillir">Glissez le bord du pain sous le houmous, puis rapprochez les doigts pour retenir la bouchée.</p></div></div></div>
 </section>
 
